@@ -1,7 +1,7 @@
 <template>
 	<div class="contents bg-white">
+		<form @submit.prevent="login">
 		<div class="sign_layer">
-			<form @submit.prevent="login">
 			<div class="sign_form">
 				<span class="sign_title">로 그 인</span>
 				<div class="form-group">
@@ -29,9 +29,9 @@
 				<br/>
 				<a v-bind:href='find_pass'><span class="sign_title">비밀번호를 잊으셨나요?</span></a>
 			</div>
-			</form>
 			<div class="sign_addon"></div>
 		</div>
+		</form>
 	</div>
 </template>
 

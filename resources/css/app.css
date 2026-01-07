@@ -51,6 +51,7 @@
 
 .sign_form {
 	width: 480px;
+	max-width: 100%;
 	height: 100%;
 	background-color: white;
 	padding: 5% 3% 5% 3%;
