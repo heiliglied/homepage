@@ -14,5 +14,6 @@
 	<body @yield('body_class')>
 		@yield('contents')
 	</body>
+	<script src="/js/bootstrap.bundle.min.js"></script>
 	@yield('scripts')
 <html>
