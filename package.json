@@ -1,17 +1,17 @@
 {
+    "$schema": "https://www.schemastore.org/package.json",
     "private": true,
     "type": "module",
     "scripts": {
-        "dev": "vite",
-        "build": "vite build"
+        "build": "vite build",
+        "dev": "vite"
     },
     "devDependencies": {
         "@popperjs/core": "^2.11.6",
         "axios": "^1.6.4",
         "bootstrap": "^5.2.3",
-        "laravel-vite-plugin": "^1.0.5",
-        "sass": "^1.56.1",
-        "vite": "^5.4.2"
+        "laravel-vite-plugin": "^3.1",
+        "vite": "^8.0.0"
     },
     "dependencies": {
         "@ckeditor/ckeditor5-alignment": "^43.3.1",
@@ -30,13 +30,8 @@
         "@ckeditor/ckeditor5-theme-lark": "^43.3.1",
         "@ckeditor/ckeditor5-typing": "^43.3.1",
         "@ckeditor/ckeditor5-vue": "^7.3.0",
-        "@vitejs/plugin-react": "^4.3.1",
-        "@vitejs/plugin-vue": "^5.1.2",
-        "lodash": "^4.17.21",
+        "@vitejs/plugin-vue": "^6.0.0",
         "monaco-editor": "^0.52.0",
-        "react": "^18.3.1",
-        "react-dom": "^18.3.1",
-        "sweetalert2": "^11.6.13",
-        "toastr": "^2.1.4"
+        "sweetalert2": "^11.6.13"
     }
 }

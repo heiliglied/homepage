@@ -2,7 +2,7 @@
 
 namespace App\Extra;
 
-use App\Models\jobCheck;
+use App\Models\JobCheck;
 use Illuminate\Support\Facades\DB;
 use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheet\Writer\Xlsx;
@@ -15,7 +15,7 @@ class JobLib
 	public function createData(String $jobkey)
 	{
 		try {
-			jobCheck::create(
+			JobCheck::create(
 				[
 					'jobkey' => $jobkey,
 					'status' => 'I',
@@ -29,7 +29,7 @@ class JobLib
 				'status' => 'success',
 				'msg' => 'Job 시작',
 			];
-		} catch(Exception $e) {
+		} catch(\Exception $e) {
 			return [
 				'status' => 'error',
 				'msg' => 'Job 시작 실패',
@@ -39,7 +39,7 @@ class JobLib
 	
 	public function jobCheck(String $jobkey)
 	{
-		$job = jobCheck::where('jobkey', $jobkey)->first();
+		$job = JobCheck::where('jobkey', $jobkey)->first();
 		if(empty($job)) {
 			return [
 				'status' => 'fail',
@@ -55,7 +55,7 @@ class JobLib
 	
 	public function deleteJob(String $jobkey)
 	{
-		jobCheck::where('jobkey', $jobkey)->delete();
+		JobCheck::where('jobkey', $jobkey)->delete();
 		
 		return [
 			'status' => 'success',
@@ -88,7 +88,7 @@ class JobLib
 		$writer = new Xlsx();
 		$writer->save($file_path);
 		
-		jobCheck::where('jobkey', $jobkey)->update(
+		JobCheck::where('jobkey', $jobkey)->update(
 			[
 				'status' => 'E',
 				'return' => $file_path,

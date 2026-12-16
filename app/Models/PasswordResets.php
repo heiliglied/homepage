@@ -3,7 +3,9 @@
 namespace App\Models;
 
 use Illuminate\Database\Eloquent\Model;
+use Illuminate\Database\Eloquent\Attributes\Fillable;
 
+#[Fillable(['email', 'token'])]
 class PasswordResets extends Model
 {
     protected $table = 'password_reset_tokens';
@@ -11,7 +13,4 @@ class PasswordResets extends Model
 	const UPDATED_AT = null;
 	public $primaryKey = 'email';
 	
-	protected $fillable = [
-        'email', 'token',
-    ];
 }

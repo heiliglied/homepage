@@ -30,6 +30,28 @@ return [
 
     'disks' => [
 
+        /*
+        | Laravel 13 기본값 (참고용). 이 프로젝트는 storage/app 루트와
+        | custom/upload 디스크에 의존하므로 변경하면 기존 파일 경로가 깨진다.
+        |
+        | 'local' => [
+        |     'driver' => 'local',
+        |     'root' => storage_path('app/private'),
+        |     'serve' => true,
+        |     'throw' => false,
+        |     'report' => false,
+        | ],
+        |
+        | 'public' => [
+        |     'driver' => 'local',
+        |     'root' => storage_path('app/public'),
+        |     'url' => rtrim(env('APP_URL', 'http://localhost'), '/').'/storage',
+        |     'visibility' => 'public',
+        |     'throw' => false,
+        |     'report' => false,
+        | ],
+        */
+
         'local' => [
             'driver' => 'local',
             'root' => storage_path('app'),

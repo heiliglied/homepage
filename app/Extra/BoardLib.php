@@ -186,8 +186,7 @@ class BoardLib
 				//values => /storage/temps/~~~
 				$new_value = str_replace('/storage/temps/', '/temps/', $value);
 				$move_path = $FileLibrary->copyFromTemporaryToNew($new_value, 'images', 'custom');
-				$move_path_replace = str_replace(env('SERVER_ROOT_DIR') . '/storage/app/public', '', $move_path);
-				$replace_contents = str_replace($value, '/storage/' . $move_path_replace, $replace_contents);
+				$replace_contents = str_replace($value, '/storage/' . $move_path, $replace_contents);
 			}
 			
 			return [
@@ -365,7 +364,6 @@ class BoardLib
 				
 				foreach($files as $value) {
 					$FileLibrary->deleteFile($value->renamed_name, 'upload');
-					exit;
 				}
 			}
 			
